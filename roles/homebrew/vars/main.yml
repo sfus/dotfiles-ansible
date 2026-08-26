@@ -13,6 +13,7 @@ homebrew_taps:
   - daipeihust/tap # for im-select
   - kbrdn1/tap # for gwm
   - ory/tap # for ory cli
+  - us/tap # for mocker
   # - sfus/customs
 
 # Homebrew 6 refuses to load formulae from non-official taps until they are
@@ -25,6 +26,7 @@ homebrew_trusted_formulae:
   - kbrdn1/tap/gwm
   - laishulu/homebrew/macism
   - ory/tap/cli
+  - us/tap/mocker
 
 homebrew_my_packages: []
   # - name: sfus/customs/utf8proc
@@ -43,6 +45,7 @@ homebrew_packages:
   - name: hub
   - name: less
   - name: mas
+  - name: mocker
   # - name: npm
   # - name: peco
   # python is installed and symlinked by the python role
