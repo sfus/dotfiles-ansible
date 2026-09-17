@@ -64,6 +64,8 @@ homebrew_other_packages:
   - name: bat
   # Runtime required by the herdr-browser plugin (see roles/herdr/vars/main.yml).
   - name: bun
+  # Cloud SQL Auth Proxy v2. Used to reach GCP Cloud SQL instances from this machine.
+  - name: cloud-sql-proxy
   - name: cmigemo
   - name: ctags
   # - name: drone@0.8.6
