@@ -119,6 +119,8 @@ homebrew_other_packages:
   - name: redis
   # - name: rcmdnk/rcmdnkpac/parse-plist
   - name: ripgrep
+  # Docker-compatible REST API on top of Apple container.
+  - name: socktainer
   - name: source-highlight
   - name: sqlite
   - name: ssh-copy-id
